@@ -106,7 +106,8 @@ para vínculo paciente–profissional via PsiqueFlow.
 
 | | |
 |---|---|
-| ![Site - menu mobile](docs/prints/site-mobile-menu.png) | |
+| ![Site - menu mobile](docs/prints/site-mobile-menu.png) | ![App - onboarding final](docs/prints/app-onboarding.png) |
+| ![App - paywall Premium](docs/prints/app-paywall-premium.png) | |
 
 ## Outros cases do portfólio
 
