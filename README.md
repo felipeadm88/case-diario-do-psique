@@ -110,7 +110,7 @@ para vínculo paciente–profissional via PsiqueFlow.
 | ![Meu diário](docs/prints/app-diario.png) | ![Escrita - práticas guiadas](docs/prints/app-escrita.png) |
 | ![Menu](docs/prints/app-menu.png) | ![Rituais](docs/prints/app-rituais.png) |
 | ![Resultados](docs/prints/app-resultados.png) | ![Onboarding](docs/prints/app-onboarding.png) |
-| ![Paywall Premium](docs/prints/app-paywall-premium.png) | ![Site - menu mobile](docs/prints/site-mobile-menu.png) |
+| ![Paywall Premium](docs/prints/app-paywall-premium.png) | ![Tarefas do profissional](docs/prints/app-tarefas.png) |
 
 ## Outros cases do portfólio
 
