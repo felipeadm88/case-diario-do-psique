@@ -106,8 +106,11 @@ para vínculo paciente–profissional via PsiqueFlow.
 
 | | |
 |---|---|
-| ![App - home: como você está hoje](docs/prints/app-home.png) | ![Site - menu mobile](docs/prints/site-mobile-menu.png) |
-| ![App - onboarding final](docs/prints/app-onboarding.png) | ![App - paywall Premium](docs/prints/app-paywall-premium.png) |
+| ![Home - como você está hoje](docs/prints/app-home.png) | ![Emoções - termômetro emocional](docs/prints/app-emocoes.png) |
+| ![Meu diário](docs/prints/app-diario.png) | ![Escrita - práticas guiadas](docs/prints/app-escrita.png) |
+| ![Menu](docs/prints/app-menu.png) | ![Rituais](docs/prints/app-rituais.png) |
+| ![Resultados](docs/prints/app-resultados.png) | ![Onboarding](docs/prints/app-onboarding.png) |
+| ![Paywall Premium](docs/prints/app-paywall-premium.png) | ![Site - menu mobile](docs/prints/site-mobile-menu.png) |
 
 ## Outros cases do portfólio
 
