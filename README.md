@@ -114,6 +114,6 @@ para vínculo paciente–profissional via PsiqueFlow.
 
 ## Outros cases do portfólio
 
-- [ScrumBan / NexoFlow](https://github.com/felipeadm88/scrumban) — SaaS de gestão estratégica e de processos (com código aberto neste repo)
+- [Case — NexoFlow](https://github.com/felipeadm88/case-nexoflow) — SaaS de gestão estratégica e de processos (com código aberto neste repo)
 - [Case — PsiqueFlow](https://github.com/felipeadm88/case-psiqueflow)
 - [Case — Cria Sales Agent](https://github.com/felipeadm88/case-cria-sales-agent)
